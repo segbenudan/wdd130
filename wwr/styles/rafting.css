@@ -10,6 +10,9 @@
 header{
     background-color: var(--primary-color);
     color:var(--accent2-color);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
 }
 
 *{
@@ -36,6 +39,10 @@ h1,h2{
 nav,p,section,article{
     margin: 16px;
     padding:8px;
+    display: flex;
+    justify-content: space-around;
+    
+
 }
 
 .socialmedia a{

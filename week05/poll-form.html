@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang='en'>
+
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>My Page</title>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My website</h1>
+    </header>
+
+    <main>
+        <h2>About Me</h2>
+        <p></p>
+        <form>
+            <fieldset>
+                <legend>Contact Information</legend>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+                <label for="usermail">Email</label>
+                <input type="email" id="usermail" name="usermail" required>
+            </fieldset>
+
+            <label for="quantity">Select Quantity</label>
+            <select name="quantity" id="quantity">
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+            </select>
+
+
+            <fieldset>
+                <legend>Questions</legend>
+                <label for="browser" >What is your favourite internet browser?</label>
+                <select name="browser" id="browser">
+                    <option value="Chrome">Chrome</option>
+                    <option value="firefox">Firefox</option>
+                    <option value="edge">Edge</option>
+                    <option value="brave">Brave</option>
+                    <option value="bing">Bing</option>
+                </select>
+                <label for="pet">Do you have a household pet?</label>
+                <input type="checkbox" id="pet" name="pet">
+                <label for="places">List the places you have lived:</label>
+                <textarea id="places" name="places" rows="4" placeholder="Stillwater Florida, Amsterdam Netherlands,Timbuktu Mail"></textarea>
+            </fieldset>
+            <button type="Submit">Submit Poll</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 | HTML Form - User Poll Activity | Daniel Samegbe</p>
+    </footer>
+</body>
+</html>

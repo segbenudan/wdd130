@@ -59,8 +59,8 @@ label{
 }
 
 input, select, textarea{
-    padding: 1rem;
-    font-size: 0.5rem;
+    padding: 0.5rem;
+    font-size: 1.1rem;
 }
 
 input[type="checkbox"] {
@@ -101,7 +101,7 @@ footer{
 }
 
 .label-wide{
-    grid-template-columns: 2.5fr 1fr;
+    grid-template-columns: 3fr 1fr;
     margin: 0.5rem 0;
 }
 

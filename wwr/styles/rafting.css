@@ -344,3 +344,52 @@ button:hover{
     background-color:var(--secondary-color) ;
 }
 
+.trips-hero{
+    position: relative;
+    text-align: center;
+}
+
+.trips-hero img{
+    display: block;
+    width:100%;
+    height: 440px;
+    object-fit: cover;
+}
+ .trips-hero h1{
+    position:absolute;
+    top: 20%;
+    left: 0;
+    width: 100%;
+    color: white;
+    font-size: 2.5rem;
+ }
+
+ .trips-hero a{
+    position: absolute;
+    top: 55%;
+    left: 50;
+    transform:translateX(-50%)
+    background-color:var(--accent-color);
+    color:white;
+    padding:12px 25px;
+    border-radius:5px;
+ }
+
+ .trip-container{
+    display: grid;
+    grid-template-columns:1fr;
+    gap: 20px;
+    padding:30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+ }
+
+ .trip.card{
+    background-color: whitesmoke;
+    padding: 20px;
+    text-align: center;
+    border-radius: 7px;
+    box-shadow:0 4px 8px rgba(0, 0, 0, 0.3);
+
+
+ }
+
